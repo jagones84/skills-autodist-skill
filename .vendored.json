@@ -34,7 +34,7 @@
     "android/connect-to-dgx-spark": {
       "reason": "payload lives only in the store; the same-named copies elsewhere are duplicates inside other harnesses or non-git dirs, not upstreams",
       "files": 3,
-      "observed_source": "/home/jagones/Repositories/maka-mods/desktop/workspaces/default/skills/connect-to-dgx-spark"
+      "observed_source": "/home/jagones/Repositories/_workspace/maka-mods/desktop/workspaces/default/skills/connect-to-dgx-spark"
     },
     "android/termux-ssh": {
       "reason": "payload lives only in the store: no DGX-native repository holds this skill",
