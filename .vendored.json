@@ -49,7 +49,7 @@
     "data/data-analysis": {
       "reason": "payload lives only in the store: no DGX-native repository holds this skill",
       "files": 2,
-      "observed_source": "/home/jagones/Repositories/deer-flow/backend/.deer-flow/skills_view/public/data-analysis"
+      "observed_source": "/home/jagones/Repositories/third-parties/deer-flow/backend/.deer-flow/skills_view/public/data-analysis"
     },
     "dev/local-mcp-servers-bridge": {
       "reason": "payload lives only in the store: no DGX-native repository holds this skill",

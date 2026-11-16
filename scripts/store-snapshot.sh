@@ -8,7 +8,7 @@
 # Usage:  bash scripts/store-snapshot.sh
 set -euo pipefail
 
-STORE="/home/jagones/Repositories/skills-autodist-skill"
+STORE="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
 DEST="/home/jagones/backups/skills-store-snapshots"
 CATS="android data dev lark launchfast media meta mobile omh ops research tg"
 
