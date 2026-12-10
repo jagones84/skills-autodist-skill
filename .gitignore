@@ -24,6 +24,18 @@ __pycache__/
 /ops/
 /research/
 /tg/
+# symlink verso altri repo locali (mai committare) + retired locale
+/codebase
+/govern
+/intake
+/observe
+/method
+/release
+/ship
+/supply
+/verify
+/_retired/
+/gamedev/qa-game
 # opt-in external catalogs: adopted as symlinks, selected by NO harness
 /catalog/
 /_sources/
