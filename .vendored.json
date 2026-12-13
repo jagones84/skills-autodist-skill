@@ -246,6 +246,31 @@
       "files": 1,
       "observed_source": null
     },
+    "method/academic-paper-writing": {
+      "reason": "payload lives only in the store: personal method skill, no DGX-native repository holds it",
+      "files": 1,
+      "observed_source": null
+    },
+    "method/document-ingest": {
+      "reason": "payload lives only in the store: personal method skill, no DGX-native repository holds it",
+      "files": 1,
+      "observed_source": null
+    },
+    "method/minimal-agent-loop": {
+      "reason": "payload lives only in the store: personal method skill, no DGX-native repository holds it",
+      "files": 1,
+      "observed_source": null
+    },
+    "method/spec-driven-development": {
+      "reason": "payload lives only in the store: personal method skill, no DGX-native repository holds it",
+      "files": 1,
+      "observed_source": null
+    },
+    "method/web-data": {
+      "reason": "payload lives only in the store: personal method skill, no DGX-native repository holds it",
+      "files": 1,
+      "observed_source": null
+    },
     "ops/cccc-orchestration": {
       "reason": "payload lives only in the store: no DGX-native repository holds this skill",
       "files": 1,
